@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clinic Management System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f8fb;
+    line-height:1.6;
+}
+
+header{
+    background:#0077b6;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+               url('https://images.unsplash.com/photo-1576091160550-2173dba999ef');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#00b4d8;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.section{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:25px;
+    color:#0077b6;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.appointment-form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:500px;
+    margin:auto;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form button{
+    padding:12px;
+    font-size:16px;
+}
+
+.appointment-form button{
+    background:#0077b6;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+table{
+    width:80%;
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+}
+
+table,th,td{
+    border:1px solid #ccc;
+}
+
+th,td{
+    padding:15px;
+}
+
+th{
+    background:#0077b6;
+    color:white;
+}
+
+footer{
+    background:#023e8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    table{
+        width:100%;
+        font-size:14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">MediCare Clinic</h2>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Doctors</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Your Health, Our Priority</h1>
+        <p>Professional healthcare services with expert doctors.</p>
+        <button>Book Appointment</button>
+    </div>
+</section>
+
+<section class="section">
+    <h2>About Us</h2>
+    <p>We provide quality healthcare services with modern technology and experienced doctors.</p>
+</section>
+
+<section class="section">
+    <h2>Services</h2>
+    <div class="grid">
+        <div class="card">General Checkup</div>
+        <div class="card">Laboratory</div>
+        <div class="card">Emergency Care</div>
+        <div class="card">Pharmacy</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Our Doctors</h2>
+    <div class="grid">
+        <div class="card">Dr. Ronak  - Cardiologist</div>
+        <div class="card">Dr. Kritika- Pediatrician</div>
+        <div class="card">Dr. Krisha - Surgeon</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Departments</h2>
+    <div class="grid">
+        <div class="card">Cardiology</div>
+        <div class="card">Neurology</div>
+        <div class="card">Orthopedics</div>
+        <div class="card">Dental</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Book Appointment</h2>
+    <form class="appointment-form">
+        <input type="text" placeholder="Patient Name">
+        <input type="email" placeholder="Email">
+        <input type="date">
+        <select>
+            <option>Select Department</option>
+            <option>Cardiology</option>
+            <option>Dental</option>
+            <option>Neurology</option>
+        </select>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<section class="section">
+    <h2>Patient Records</h2>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>001</td>
+            <td>Ram Bahadur</td>
+            <td>Cardiology</td>
+            <td>Active</td>
+        </tr>
+        <tr>
+            <td>002</td>
+            <td>Sita KC</td>
+            <td>Dental</td>
+            <td>Pending</td>
+        </tr>
+    </table>
+</section>
+
+<section class="section">
+    <h2>Testimonials</h2>
+    <div class="grid">
+        <div class="card">Excellent service and friendly doctors.</div>
+        <div class="card">Clean environment and quick treatment.</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Contact</h2>
+    <p>Email: clinic@email.com</p>
+    <p>Phone: +977 9800000000</p>
+    <p>Address: Kathmandu, Nepal</p>
+</section>
+
+<footer>
+    <p>© 2026 MediCare Clinic. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
