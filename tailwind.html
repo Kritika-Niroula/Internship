@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Management System</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-slate-50">
+
+    <!-- Header -->
+    <header class="bg-sky-700 sticky top-0 z-50">
+        <nav class="flex flex-col md:flex-row justify-between items-center px-10 py-4">
+            <h2 class="text-white text-2xl font-bold">MediCare Clinic</h2>
+
+            <ul class="flex flex-col md:flex-row gap-5 text-center mt-3 md:mt-0">
+                <li><a href="#" class="text-white font-semibold hover:text-sky-200">Home</a></li>
+                <li><a href="#" class="text-white font-semibold hover:text-sky-200">About</a></li>
+                <li><a href="#" class="text-white font-semibold hover:text-sky-200">Services</a></li>
+                <li><a href="#" class="text-white font-semibold hover:text-sky-200">Doctors</a></li>
+                <li><a href="#" class="text-white font-semibold hover:text-sky-200">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+        class="h-[90vh] flex items-center justify-center text-center text-white bg-cover bg-center"
+        style="background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('https://images.unsplash.com/photo-1576091160550-2173dba999ef');">
+
+        <div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                Your Health, Our Priority
+            </h1>
+
+            <p class="text-lg">
+                Professional healthcare services with expert doctors.
+            </p>
+
+            <button
+                class="mt-5 px-6 py-3 bg-cyan-500 hover:bg-cyan-600 rounded text-white">
+                Book Appointment
+            </button>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="py-16 px-10 text-center">
+        <h2 class="text-3xl font-bold text-sky-700 mb-6">About Us</h2>
+        <p>
+            We provide quality healthcare services with modern technology and
+            experienced doctors.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section class="py-16 px-10 text-center">
+        <h2 class="text-3xl font-bold text-sky-700 mb-8">Services</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-white p-8 rounded-lg shadow">General Checkup</div>
+            <div class="bg-white p-8 rounded-lg shadow">Laboratory</div>
+            <div class="bg-white p-8 rounded-lg shadow">Emergency Care</div>
+            <div class="bg-white p-8 rounded-lg shadow">Pharmacy</div>
+        </div>
+    </section>
+
+    <!-- Doctors -->
+    <section class="py-16 px-10 text-center">
+        <h2 class="text-3xl font-bold text-sky-700 mb-8">Our Doctors</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="bg-white p-8 rounded-lg shadow">
+                Dr. Ronak - Cardiologist
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow">
+                Dr. Kritika - Pediatrician
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow">
+                Dr. Krisha - Surgeon
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments -->
+    <section class="py-16 px-10 text-center">
+        <h2 class="text-3xl font-bold text-sky-700 mb-8">Departments</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-white p-8 rounded-lg shadow">Cardiology</div>
+            <div class="bg-white p-8 rounded-lg shadow">Neurology</div>
+            <div class="bg-white p-8 rounded-lg shadow">Orthopedics</div>
+            <div class="bg-white p-8 rounded-lg shadow">Dental</div>
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section class="py-16 px-10 text-center">
+        <h2 class="text-3xl font-bold text-sky-700 mb-8">
+            Book Appointment
+        </h2>
+
+        <form class="max-w-lg mx-auto flex flex-col gap-4">
+            <input
+                type="text"
+                placeholder="Patient Name"
+                class="border p-3 rounded">
+
+            <input
+                type="email"
+                placeholder="Email"
+                class="border p-3 rounded">
+
+            <input
+                type="date"
+                class="border p-3 rounded">
+
+            <select class="border p-3 rounded">
+                <option>Select Department</option>
+                <option>Cardiology</option>
+                <option>Dental</option>
+                <option>Neurology</option>
+            </select>
+
+            <button
+                type="submit"
+                class="bg-sky-700 text-white py-3 rounded hover:bg-sky-800">
+                Submit
+            </button>
+        </form>
+    </section>
+
+    <!-- Patient Records -->
+    <section class="py-16 px-5 md:px-10 text-center overflow-x-auto">
+        <h2 class="text-3xl font-bold text-sky-700 mb-8">
+            Patient Records
+        </h2>
+
+        <table class="w-full md:w-4/5 mx-auto bg-white border border-gray-300">
+            <thead>
+                <tr class="bg-sky-700 text-white">
+                    <th class="border p-4">ID</th>
+                    <th class="border p-4">Name</th>
+                    <th class="border p-4">Department</th>
+                    <th class="border p-4">Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td class="border p-4">001</td>
+                    <td class="border p-4">Ram Bahadur</td>
+                    <td class="border p-4">Cardiology</td>
+                    <td class="border p-4">Active</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-4">002</td>
+                    <td class="border p-4">Sita KC</td>
+                    <td class="border p-4">Dental</td>
+                    <td class="border p-4">Pending</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 px-10 text-center">
+        <h2 class="text-3xl font-bold text-sky-700 mb-8">
+            Testimonials
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="bg-white p-8 rounded-lg shadow">
+                Excellent service and friendly doctors.
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow">
+                Clean environment and quick treatment.
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="py-16 px-10 text-center">
+        <h2 class="text-3xl font-bold text-sky-700 mb-6">Contact</h2>
+
+        <p>Email: clinic@email.com</p>
+        <p>Phone: +977 9800000000</p>
+        <p>Address: Kathmandu, Nepal</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white text-center py-5">
+        <p>© 2026 MediCare Clinic. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
